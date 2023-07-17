@@ -33,4 +33,4 @@ check inst:   %7 = phi i64 [ 0, %3 ], [ %14, %5 ]
 ```
 
 ### Data FLow Graph (DFG)
-![image](https://github.com/yyan7223/CGRA-Flow/assets/75010093/f0de951a-06b0-4621-a64a-1b71e992a8f5){:height="50%" width="50%"}
+![image](https://github.com/yyan7223/CGRA-Flow/assets/75010093/f0de951a-06b0-4621-a64a-1b71e992a8f5)
